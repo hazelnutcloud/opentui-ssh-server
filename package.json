@@ -1,0 +1,30 @@
+{
+  "name": "ssh-opentui",
+  "module": "src/index.tsx",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:server": "bun run src/server.ts",
+    "dev:client": "ssh -p 2222 user@localhost",
+    "keygen": "ssh-keygen -t rsa -b 4096 -f ssh_host_rsa_key -N '' && ssh-keygen -t ecdsa -f ssh_host_ecdsa_key -N ''"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/ssh2": "^1.15.5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@babel/core": "^7.28.3",
+    "@babel/preset-typescript": "^7.27.1",
+    "@lydell/node-pty": "^1.1.0",
+    "@opentui/core": "^0.1.14",
+    "@opentui/solid": "^0.1.14",
+    "babel-preset-solid": "^1.9.9",
+    "bun-pty": "^0.3.2",
+    "node-pty": "^1.0.0",
+    "solid-js": "^1.9.9",
+    "ssh2": "^1.17.0"
+  }
+}
